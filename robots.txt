@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shorelinepestcontrolco.com/sitemap.xml
